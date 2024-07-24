@@ -1,1 +1,1 @@
-List of publications concerning or using PICNIC.
+PICNIC is a Particle-In-Cell code with Nicely Incorporated Collisions.
